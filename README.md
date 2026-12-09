@@ -1,2 +1,5 @@
 # Programa-Git.
 Herramientas de versionamiento (GIT) instalada y configurada
+# Crear el repositorio en GitHub y copiar su url con el protocolo https.
+> git remote add github url
+> git remote -v
